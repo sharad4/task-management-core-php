@@ -1,0 +1,20 @@
+{
+    "name": "interview-prep/task-management",
+    "description": "Production-level PHP Task Management System for Interview Preparation",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Interview Candidate",
+            "email": "candidate@example.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
